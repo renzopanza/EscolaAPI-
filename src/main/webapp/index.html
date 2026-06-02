@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>EscolaAPI - API de Alunos</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f4f4f4; }
+        h1 { color: #2c3e50; }
+        code { background: #eaeaea; padding: 2px 6px; border-radius: 4px; }
+        table { border-collapse: collapse; margin-top: 16px; background: #fff; }
+        th, td { border: 1px solid #bbb; padding: 8px 12px; text-align: left; }
+        th { background: #2c3e50; color: #fff; }
+    </style>
+</head>
+<body>
+    <h1>EscolaAPI - API RESTful de Alunos</h1>
+    <p>A aplicação está rodando. Use os seguintes endpoints:</p>
+
+    <table>
+        <thead>
+            <tr><th>Método</th><th>URL</th><th>Descrição</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>GET</td>    <td><code>/EscolaAPI/api/alunos</code></td>             <td>Lista todos os alunos</td></tr>
+            <tr><td>GET</td>    <td><code>/EscolaAPI/api/alunos/{matricula}</code></td> <td>Busca aluno por matrícula</td></tr>
+            <tr><td>POST</td>   <td><code>/EscolaAPI/api/alunos</code></td>             <td>Insere novo aluno</td></tr>
+            <tr><td>PUT</td>    <td><code>/EscolaAPI/api/alunos/{matricula}</code></td> <td>Atualiza aluno</td></tr>
+            <tr><td>DELETE</td> <td><code>/EscolaAPI/api/alunos/{matricula}</code></td> <td>Remove aluno</td></tr>
+        </tbody>
+    </table>
+
+    <p style="margin-top:24px;">Teste os endpoints usando o <strong>Postman</strong> ou o <strong>cURL</strong>.</p>
+</body>
+</html>
